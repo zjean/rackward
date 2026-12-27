@@ -6,6 +6,12 @@ and uses the section as the release notes, and the app shows it under *What's ne
 (decision 0034). Work not released yet goes under *Unreleased*. The `VERSION` file is the number a build from
 source carries; set it to the new number with the release's section.
 
+## Unreleased
+
+- **An unmanaged switch that dies is named in the alert.** When everything behind a switch you added by hand stops answering at once, you get one message that says that
+  switch is probably down, not one for every device on it. It needs checks on devices on at least two of its cables.
+- **A switch added by hand is no longer blamed for everything behind it.** With its own port filled in on the cable, it counted as unreachable all the time.
+
 ## v1.28.0 — 2026-12-28
 
 - **Reminders, if you want them:** the small clock beside a notification (or a whole category) tells you again every 6 hours, every day, every week or as often as you like, for as long as

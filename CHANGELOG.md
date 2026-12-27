@@ -11,6 +11,7 @@ source carries; set it to the new number with the release's section.
 - **An unmanaged switch that dies is named in the alert.** When everything behind a switch you added by hand stops answering at once, you get one message that says that
   switch is probably down, not one for every device on it. It needs checks on devices on at least two of its cables.
 - **A switch added by hand is no longer blamed for everything behind it.** With its own port filled in on the cable, it counted as unreachable all the time.
+- **TP-Link TL-SG108PE** is in the gear library.
 
 ## v1.28.0 — 2026-12-28
 
